@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/sergisimo/ledger/internal/platform/utils/varutils"
+	"github.com/sergisimo/anvil/utils/varutils"
 	"github.com/stretchr/testify/assert"
 )
 

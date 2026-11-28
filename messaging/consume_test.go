@@ -8,8 +8,8 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/inmem"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/inmem"
 )
 
 func TestConsume(t *testing.T) {

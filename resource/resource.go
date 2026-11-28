@@ -3,7 +3,7 @@ package resource
 import (
 	"time"
 
-	"github.com/sergisimo/ledger/internal/platform/resource/pb"
+	"github.com/sergisimo/anvil/resource/pb"
 	"google.golang.org/protobuf/types/known/timestamppb"
 )
 

@@ -9,15 +9,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/orlangure/gnomock"
-	redispreset "github.com/orlangure/gnomock/preset/redis"
 	goredis "github.com/redis/go-redis/v9"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	tcredis "github.com/testcontainers/testcontainers-go/modules/redis"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
-	"github.com/sergisimo/ledger/internal/platform/messaging/redis"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
+	"github.com/sergisimo/anvil/messaging/redis"
 )
 
 // waitTimeout bounds every wait against the shared server container.
@@ -28,16 +27,23 @@ const waitTimeout = 10 * time.Second
 var testURL string
 
 func TestMain(m *testing.M) {
-	container, err := gnomock.Start(redispreset.Preset(redispreset.WithVersion("7.4")))
+	ctx := context.Background()
+	container, err := tcredis.Run(ctx, "redis:7.4")
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "failed to start the redis container: %v\n", err)
 		os.Exit(1)
 	}
-	testURL = fmt.Sprintf("redis://%s:%d/0", container.Host, container.DefaultPort())
+	addr, err := container.ConnectionString(ctx)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "failed to get the redis connection string: %v\n", err)
+		_ = container.Terminate(ctx)
+		os.Exit(1)
+	}
+	testURL = addr + "/0"
 
 	code := m.Run()
 
-	if err := gnomock.Stop(container); err != nil {
+	if err := container.Terminate(ctx); err != nil {
 		fmt.Fprintf(os.Stderr, "failed to stop the redis container: %v\n", err)
 	}
 	os.Exit(code)

@@ -7,8 +7,8 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/types/sets"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/types/sets"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

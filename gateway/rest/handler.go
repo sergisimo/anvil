@@ -4,13 +4,13 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/filter"
-	"github.com/sergisimo/ledger/internal/platform/query"
-	"github.com/sergisimo/ledger/internal/platform/resource"
-	"github.com/sergisimo/ledger/internal/platform/usecase"
-	"github.com/sergisimo/ledger/internal/platform/utils/sliceutils"
-	"github.com/sergisimo/ledger/internal/platform/utils/varutils"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/filter"
+	"github.com/sergisimo/anvil/query"
+	"github.com/sergisimo/anvil/resource"
+	"github.com/sergisimo/anvil/usecase"
+	"github.com/sergisimo/anvil/utils/sliceutils"
+	"github.com/sergisimo/anvil/utils/varutils"
 )
 
 // --------------------------------------------------------------- Contract

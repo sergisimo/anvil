@@ -14,9 +14,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/logging"
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/inmem"
+	"github.com/sergisimo/anvil/logging"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/inmem"
 )
 
 // Timeout bounds every wait performed by the package helpers.

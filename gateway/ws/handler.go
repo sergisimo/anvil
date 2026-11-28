@@ -3,7 +3,7 @@ package ws
 import (
 	"context"
 
-	"github.com/sergisimo/ledger/internal/platform/logging"
+	"github.com/sergisimo/anvil/logging"
 )
 
 // --------------------------------------------------------------- Contract

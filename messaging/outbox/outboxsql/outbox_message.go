@@ -6,8 +6,8 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/outbox"
 )
 
 // TableName is the database table holding the outbox messages.

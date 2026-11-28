@@ -7,7 +7,7 @@ package usecasetest
 import (
 	"context"
 
-	"github.com/sergisimo/ledger/internal/platform/resource"
+	"github.com/sergisimo/anvil/resource"
 	mock "github.com/stretchr/testify/mock"
 )
 

@@ -5,7 +5,7 @@ import (
 
 	"golang.org/x/exp/constraints"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
+	"github.com/sergisimo/anvil/fields"
 )
 
 // --------------------------------------------------------------- Contract

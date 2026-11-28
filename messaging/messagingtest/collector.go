@@ -10,8 +10,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/inmem"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/inmem"
 )
 
 // Collector records the typed payloads a topic subscription receives. It is

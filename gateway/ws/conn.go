@@ -10,8 +10,8 @@ import (
 	"github.com/coder/websocket"
 	"github.com/google/uuid"
 
-	"github.com/sergisimo/ledger/internal/platform/authx"
-	"github.com/sergisimo/ledger/internal/platform/logging"
+	"github.com/sergisimo/anvil/authx"
+	"github.com/sergisimo/anvil/logging"
 )
 
 // --------------------------------------------------------------- Contract

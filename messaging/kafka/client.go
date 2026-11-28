@@ -6,8 +6,8 @@ import (
 
 	"github.com/twmb/franz-go/pkg/kgo"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/logging"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/logging"
 )
 
 const FieldNameBrokers fields.Name = "brokers"

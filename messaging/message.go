@@ -5,7 +5,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
+	"github.com/sergisimo/anvil/fields"
 )
 
 const (

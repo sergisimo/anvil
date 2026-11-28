@@ -3,8 +3,8 @@ package typestest
 import (
 	"slices"
 
-	"github.com/sergisimo/ledger/internal/platform/types"
-	"github.com/sergisimo/ledger/internal/platform/utils/sliceutils"
+	"github.com/sergisimo/anvil/types"
+	"github.com/sergisimo/anvil/utils/sliceutils"
 )
 
 func ElementsMatch[T any](match func(T) func(T) bool, want ...T) func(...T) bool {

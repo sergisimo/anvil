@@ -5,7 +5,7 @@ import (
 
 	"gorm.io/gorm"
 
-	"github.com/sergisimo/ledger/internal/platform/persistence"
+	"github.com/sergisimo/anvil/persistence"
 )
 
 type Transactioner struct {

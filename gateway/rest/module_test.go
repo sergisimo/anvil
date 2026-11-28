@@ -12,8 +12,8 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxtest"
 
-	"github.com/sergisimo/ledger/internal/platform/gateway/gatewaytest"
-	"github.com/sergisimo/ledger/internal/platform/gateway/rest"
+	"github.com/sergisimo/anvil/gateway/gatewaytest"
+	"github.com/sergisimo/anvil/gateway/rest"
 )
 
 func TestModule(t *testing.T) {

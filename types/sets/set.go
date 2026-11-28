@@ -11,9 +11,9 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/sergisimo/ledger/internal/platform/types"
+	"github.com/sergisimo/anvil/types"
 
-	"github.com/sergisimo/ledger/internal/platform/utils/sliceutils"
+	"github.com/sergisimo/anvil/utils/sliceutils"
 )
 
 type (

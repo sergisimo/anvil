@@ -8,11 +8,11 @@ import (
 	"github.com/stretchr/testify/require"
 	"gorm.io/gorm"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/filter"
-	"github.com/sergisimo/ledger/internal/platform/persistence/sqldb"
-	"github.com/sergisimo/ledger/internal/platform/query"
-	"github.com/sergisimo/ledger/internal/platform/utils/varutils"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/filter"
+	"github.com/sergisimo/anvil/persistence/sqldb"
+	"github.com/sergisimo/anvil/query"
+	"github.com/sergisimo/anvil/utils/varutils"
 )
 
 // --------------------------------------------------------------- Fixtures

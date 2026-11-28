@@ -9,13 +9,13 @@ import (
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 
-	"github.com/sergisimo/ledger/internal/platform/logging"
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/inmem"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox/outboxsql"
-	"github.com/sergisimo/ledger/internal/platform/persistence"
-	"github.com/sergisimo/ledger/internal/platform/persistence/sqldb"
+	"github.com/sergisimo/anvil/logging"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/inmem"
+	"github.com/sergisimo/anvil/messaging/outbox"
+	"github.com/sergisimo/anvil/messaging/outbox/outboxsql"
+	"github.com/sergisimo/anvil/persistence"
+	"github.com/sergisimo/anvil/persistence/sqldb"
 )
 
 type AccountCreated struct {

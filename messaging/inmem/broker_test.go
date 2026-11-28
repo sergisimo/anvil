@@ -10,10 +10,10 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/inmem"
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/inmem"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
 )
 
 type event struct {

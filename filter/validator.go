@@ -6,8 +6,8 @@ import (
 	"slices"
 	"time"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/utils/varutils"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/utils/varutils"
 )
 
 type ValidationFunc func(f FieldFilter[any]) error

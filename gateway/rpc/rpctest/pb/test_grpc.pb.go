@@ -8,7 +8,7 @@ package pb
 
 import (
 	context "context"
-	rpcpb "github.com/sergisimo/ledger/internal/platform/gateway/rpc/rpcpb"
+	rpcpb "github.com/sergisimo/anvil/gateway/rpc/rpcpb"
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"

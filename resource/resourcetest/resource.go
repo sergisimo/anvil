@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sergisimo/ledger/internal/platform/resource"
+	"github.com/sergisimo/anvil/resource"
 	"github.com/stretchr/testify/assert"
 )
 

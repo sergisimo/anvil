@@ -6,9 +6,9 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/emptypb"
 
-	"github.com/sergisimo/ledger/internal/platform/query"
-	"github.com/sergisimo/ledger/internal/platform/resource"
-	"github.com/sergisimo/ledger/internal/platform/usecase"
+	"github.com/sergisimo/anvil/query"
+	"github.com/sergisimo/anvil/resource"
+	"github.com/sergisimo/anvil/usecase"
 )
 
 // --------------------------------------------------------------- Contract

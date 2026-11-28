@@ -12,9 +12,9 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/sergisimo/ledger/internal/platform/types"
-	"github.com/sergisimo/ledger/internal/platform/types/sets"
-	"github.com/sergisimo/ledger/internal/platform/utils/networkutils"
+	"github.com/sergisimo/anvil/types"
+	"github.com/sergisimo/anvil/types/sets"
+	"github.com/sergisimo/anvil/utils/networkutils"
 )
 
 // --------------------------------------------------------------- Contract

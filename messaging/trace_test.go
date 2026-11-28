@@ -6,7 +6,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
+	"github.com/sergisimo/anvil/messaging"
 )
 
 func TestTraceInjectExtract(t *testing.T) {

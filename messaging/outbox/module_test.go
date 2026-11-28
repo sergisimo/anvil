@@ -7,11 +7,11 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/fx"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging/inmem"
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox/outboxtest"
-	"github.com/sergisimo/ledger/internal/platform/persistence"
+	"github.com/sergisimo/anvil/messaging/inmem"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
+	"github.com/sergisimo/anvil/messaging/outbox"
+	"github.com/sergisimo/anvil/messaging/outbox/outboxtest"
+	"github.com/sergisimo/anvil/persistence"
 )
 
 func TestModule(t *testing.T) {

@@ -11,9 +11,9 @@ import (
 	"github.com/stretchr/testify/require"
 	"github.com/twmb/franz-go/pkg/kfake"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/kafka"
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/kafka"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
 )
 
 // waitTimeout bounds every wait: consumer-group joins take a few coordination

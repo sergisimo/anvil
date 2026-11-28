@@ -11,11 +11,11 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox"
-	"github.com/sergisimo/ledger/internal/platform/persistence"
-	"github.com/sergisimo/ledger/internal/platform/query"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/outbox"
+	"github.com/sergisimo/anvil/persistence"
+	"github.com/sergisimo/anvil/query"
 )
 
 const FieldNameTransaction fields.Name = "transaction"

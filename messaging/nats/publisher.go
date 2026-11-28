@@ -7,7 +7,7 @@ import (
 
 	"github.com/nats-io/nats.go/jetstream"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
+	"github.com/sergisimo/anvil/messaging"
 )
 
 // ErrNoAck is reported for a message the server never acknowledged before

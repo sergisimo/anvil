@@ -8,7 +8,7 @@ import (
 	"net/http/pprof"
 
 	"github.com/arl/statsviz"
-	"github.com/sergisimo/ledger/internal/platform/logging"
+	"github.com/sergisimo/anvil/logging"
 	"go.uber.org/fx"
 )
 

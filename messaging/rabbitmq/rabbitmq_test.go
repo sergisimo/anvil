@@ -9,15 +9,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/orlangure/gnomock"
-	rabbitpreset "github.com/orlangure/gnomock/preset/rabbitmq"
 	"github.com/rabbitmq/rabbitmq-amqp-go-client/pkg/rabbitmqamqp"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	tcrabbitmq "github.com/testcontainers/testcontainers-go/modules/rabbitmq"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
-	"github.com/sergisimo/ledger/internal/platform/messaging/rabbitmq"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
+	"github.com/sergisimo/anvil/messaging/rabbitmq"
 )
 
 // waitTimeout bounds every wait against the shared broker container.
@@ -28,16 +27,29 @@ const waitTimeout = 10 * time.Second
 var testURL string
 
 func TestMain(m *testing.M) {
-	container, err := gnomock.Start(rabbitpreset.Preset(rabbitpreset.WithVersion("4.1")))
+	ctx := context.Background()
+
+	container, err := tcrabbitmq.Run(ctx, "rabbitmq:4.1",
+		tcrabbitmq.WithAdminUsername("test"),
+		tcrabbitmq.WithAdminPassword("test"),
+	)
 	if err != nil {
 		fmt.Fprintf(os.Stderr, "failed to start the rabbitmq container: %v\n", err)
 		os.Exit(1)
 	}
-	testURL = fmt.Sprintf("amqp://guest:guest@%s:%d/", container.Host, container.DefaultPort())
+
+	testURL, err = container.AmqpURL(ctx)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "failed to get the URL for the rabbitmq container: %v\n", err)
+		if terminateErr := container.Terminate(ctx); terminateErr != nil {
+			fmt.Fprintf(os.Stderr, "failed to stop the rabbitmq container: %v\n", terminateErr)
+		}
+		os.Exit(1)
+	}
 
 	code := m.Run()
 
-	if err := gnomock.Stop(container); err != nil {
+	if err := container.Terminate(ctx); err != nil {
 		fmt.Fprintf(os.Stderr, "failed to stop the rabbitmq container: %v\n", err)
 	}
 	os.Exit(code)

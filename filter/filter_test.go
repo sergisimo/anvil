@@ -3,8 +3,8 @@ package filter_test
 import (
 	"testing"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/filter"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/filter"
 
 	"github.com/stretchr/testify/assert"
 )

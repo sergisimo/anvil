@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"slices"
 
-	"github.com/sergisimo/ledger/internal/platform/query"
+	"github.com/sergisimo/anvil/query"
 )
 
 // --------------------------------------------------------------- Search

@@ -3,11 +3,11 @@ package rpc_test
 import (
 	"testing"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/gateway/rpc"
-	"github.com/sergisimo/ledger/internal/platform/gateway/rpc/rpcpb"
-	"github.com/sergisimo/ledger/internal/platform/query"
-	"github.com/sergisimo/ledger/internal/platform/query/querytest"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/gateway/rpc"
+	"github.com/sergisimo/anvil/gateway/rpc/rpcpb"
+	"github.com/sergisimo/anvil/query"
+	"github.com/sergisimo/anvil/query/querytest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

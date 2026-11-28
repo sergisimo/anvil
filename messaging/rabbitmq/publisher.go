@@ -8,7 +8,7 @@ import (
 
 	"github.com/rabbitmq/rabbitmq-amqp-go-client/pkg/rabbitmqamqp"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
+	"github.com/sergisimo/anvil/messaging"
 )
 
 // ErrPublisherClosed is returned by Publish before Open or after Close.

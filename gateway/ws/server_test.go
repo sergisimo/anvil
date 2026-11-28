@@ -16,11 +16,11 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/authx/authxtest"
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/gateway/gatewaytest"
-	"github.com/sergisimo/ledger/internal/platform/gateway/ws"
-	"github.com/sergisimo/ledger/internal/platform/gateway/ws/wstest"
+	"github.com/sergisimo/anvil/authx/authxtest"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/gateway/gatewaytest"
+	"github.com/sergisimo/anvil/gateway/ws"
+	"github.com/sergisimo/anvil/gateway/ws/wstest"
 )
 
 func TestNewServer(t *testing.T) {

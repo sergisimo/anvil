@@ -9,11 +9,11 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/filter"
-	"github.com/sergisimo/ledger/internal/platform/persistence"
-	"github.com/sergisimo/ledger/internal/platform/query"
-	"github.com/sergisimo/ledger/internal/platform/types/tree"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/filter"
+	"github.com/sergisimo/anvil/persistence"
+	"github.com/sergisimo/anvil/query"
+	"github.com/sergisimo/anvil/types/tree"
 )
 
 const dialectPostgres = "postgres"

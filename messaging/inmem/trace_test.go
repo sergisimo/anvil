@@ -9,9 +9,9 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
-	"github.com/sergisimo/ledger/internal/platform/tracing"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
+	"github.com/sergisimo/anvil/tracing"
 )
 
 func TestTracePropagation(t *testing.T) {

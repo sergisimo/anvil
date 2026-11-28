@@ -3,7 +3,7 @@ package filter
 import (
 	"fmt"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
+	"github.com/sergisimo/anvil/fields"
 )
 
 type (

@@ -7,8 +7,8 @@
 package pb
 
 import (
-	rpcpb "github.com/sergisimo/ledger/internal/platform/gateway/rpc/rpcpb"
-	pb "github.com/sergisimo/ledger/internal/platform/resource/pb"
+	rpcpb "github.com/sergisimo/anvil/gateway/rpc/rpcpb"
+	pb "github.com/sergisimo/anvil/resource/pb"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	emptypb "google.golang.org/protobuf/types/known/emptypb"
@@ -324,7 +324,7 @@ const file_test_proto_rawDesc = "" +
 	"\x04List\x12 .platform.rpctest.v1.ListRequest\x1a!.platform.rpctest.v1.ListResponse\x12>\n" +
 	"\x06Create\x12\x19.platform.rpctest.v1.Test\x1a\x19.platform.rpctest.v1.Test\x12E\n" +
 	"\x05Patch\x12!.platform.rpctest.v1.PatchRequest\x1a\x19.platform.rpctest.v1.Test\x12:\n" +
-	"\x06Delete\x12\x18.platform.rpc.v1.IDQuery\x1a\x16.google.protobuf.EmptyBFZDgithub.com/sergisimo/ledger/internal/platform/gateway/rpc/rpctest/pbb\x06proto3"
+	"\x06Delete\x12\x18.platform.rpc.v1.IDQuery\x1a\x16.google.protobuf.EmptyB3Z1github.com/sergisimo/anvil/gateway/rpc/rpctest/pbb\x06proto3"
 
 var (
 	file_test_proto_rawDescOnce sync.Once

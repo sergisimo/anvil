@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/messaging"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/messaging"
 )
 
 type (

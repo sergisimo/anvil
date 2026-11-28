@@ -12,9 +12,9 @@ import (
 	"github.com/coder/websocket"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/authx/authxtest"
-	"github.com/sergisimo/ledger/internal/platform/gateway/ws"
-	"github.com/sergisimo/ledger/internal/platform/logging"
+	"github.com/sergisimo/anvil/authx/authxtest"
+	"github.com/sergisimo/anvil/gateway/ws"
+	"github.com/sergisimo/anvil/logging"
 )
 
 // Server is a ws.Server listening on a random local port.

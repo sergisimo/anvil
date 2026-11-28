@@ -3,7 +3,7 @@ package outbox
 import (
 	"context"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
+	"github.com/sergisimo/anvil/messaging"
 )
 
 type publisher struct {

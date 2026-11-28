@@ -5,20 +5,20 @@
 package outboxtest
 
 import (
+	"context"
 	"fmt"
 	"testing"
 	"time"
 
-	"github.com/orlangure/gnomock"
-	pgpreset "github.com/orlangure/gnomock/preset/postgres"
 	"github.com/stretchr/testify/require"
+	tcpostgres "github.com/testcontainers/testcontainers-go/modules/postgres"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox/outboxsql"
-	"github.com/sergisimo/ledger/internal/platform/persistence"
-	persistencesqldb "github.com/sergisimo/ledger/internal/platform/persistence/sqldb"
+	"github.com/sergisimo/anvil/messaging/outbox"
+	"github.com/sergisimo/anvil/messaging/outbox/outboxsql"
+	"github.com/sergisimo/anvil/persistence"
+	persistencesqldb "github.com/sergisimo/anvil/persistence/sqldb"
 )
 
 type (
@@ -71,23 +71,22 @@ func NewStoreWithDB(t *testing.T, db *gorm.DB) *Store {
 func NewDB(t *testing.T) *gorm.DB {
 	t.Helper()
 
-	container, err := gnomock.Start(
-		pgpreset.Preset(
-			pgpreset.WithUser("acme", "acme"),
-			pgpreset.WithDatabase("acme"),
-			pgpreset.WithVersion("18.6"),
-		),
+	container, err := tcpostgres.Run(
+		t.Context(),
+		"postgres:18.6",
+		tcpostgres.WithDatabase("acme"),
+		tcpostgres.WithUsername("acme"),
+		tcpostgres.WithPassword("acme"),
+		tcpostgres.BasicWaitStrategies(),
 	)
 	require.NoError(t, err, "failed to start postgres container")
 
 	t.Cleanup(func() {
-		require.NoError(t, gnomock.Stop(container), "failed to stop postgres container")
+		require.NoError(t, container.Terminate(context.Background()), "failed to stop postgres container")
 	})
 
-	dsn := fmt.Sprintf(
-		"host=%s port=%d user=acme password=acme dbname=acme sslmode=disable",
-		container.Host, container.DefaultPort(),
-	)
+	dsn, err := container.ConnectionString(t.Context(), "sslmode=disable")
+	require.NoError(t, err, "failed to get postgres connection string")
 
 	db, err := persistencesqldb.NewClient(persistencesqldb.WithDialector(postgres.Open(dsn)))
 	require.NoError(t, err, "failed to connect to the postgres container")

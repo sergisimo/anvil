@@ -7,8 +7,8 @@ import (
 	"os"
 	"strings"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/tracing"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/tracing"
 	"go.uber.org/fx"
 )
 

@@ -4,7 +4,7 @@ package platform.resource.v1;
 
 import "google/protobuf/timestamp.proto";
 
-option go_package = "github.com/sergisimo/ledger/internal/platform/resource/pb";
+option go_package = "github.com/sergisimo/anvil/resource/pb";
 
 message Identifier {
   string id = 1;

@@ -3,7 +3,7 @@ package outboxsql
 import (
 	"go.uber.org/fx"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox"
+	"github.com/sergisimo/anvil/messaging/outbox"
 )
 
 // StoreFx provides a Store as the outbox.Store, built from the application's *gorm.DB.

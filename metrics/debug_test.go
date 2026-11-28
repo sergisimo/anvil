@@ -10,8 +10,8 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/fx/fxtest"
 
-	"github.com/sergisimo/ledger/internal/platform/logging"
-	"github.com/sergisimo/ledger/internal/platform/metrics"
+	"github.com/sergisimo/anvil/logging"
+	"github.com/sergisimo/anvil/metrics"
 )
 
 func TestModule(t *testing.T) {

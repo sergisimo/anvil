@@ -6,8 +6,8 @@ import (
 
 	"github.com/rabbitmq/rabbitmq-amqp-go-client/pkg/rabbitmqamqp"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/logging"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/logging"
 )
 
 type (

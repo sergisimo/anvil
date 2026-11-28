@@ -7,8 +7,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/authx"
-	"github.com/sergisimo/ledger/internal/platform/authx/authxtest"
+	"github.com/sergisimo/anvil/authx"
+	"github.com/sergisimo/anvil/authx/authxtest"
 )
 
 func TestIdentityExpired(t *testing.T) {

@@ -5,8 +5,8 @@ import (
 
 	"go.uber.org/fx"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
-	"github.com/sergisimo/ledger/internal/platform/messaging/redis"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
+	"github.com/sergisimo/anvil/messaging/redis"
 )
 
 func TestModule(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/sergisimo/ledger/internal/platform/filter"
+	"github.com/sergisimo/anvil/filter"
 )
 
 func AssertField(t *testing.T, expected, actual filter.Field[any]) {

@@ -6,7 +6,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/types/typestest"
+	"github.com/sergisimo/anvil/types/typestest"
 )
 
 func eqMatcher[T comparable](elem T) func(T) bool {

@@ -11,9 +11,9 @@ import (
 	semconv "go.opentelemetry.io/otel/semconv/v1.43.0"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/sergisimo/ledger/internal/platform/logging"
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/persistence"
+	"github.com/sergisimo/anvil/logging"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/persistence"
 )
 
 type (

@@ -3,9 +3,9 @@ package query_test
 import (
 	"testing"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/filter"
-	"github.com/sergisimo/ledger/internal/platform/query"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/filter"
+	"github.com/sergisimo/anvil/query"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

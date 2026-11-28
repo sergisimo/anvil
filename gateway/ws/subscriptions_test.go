@@ -15,9 +15,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/authx"
-	"github.com/sergisimo/ledger/internal/platform/gateway/ws"
-	"github.com/sergisimo/ledger/internal/platform/gateway/ws/wstest"
+	"github.com/sergisimo/anvil/authx"
+	"github.com/sergisimo/anvil/gateway/ws"
+	"github.com/sergisimo/anvil/gateway/ws/wstest"
 )
 
 type balanceUpdated struct {

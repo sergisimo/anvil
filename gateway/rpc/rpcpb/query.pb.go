@@ -228,7 +228,7 @@ const file_query_proto_rawDesc = "" +
 	"\vtotal_count\x18\x01 \x01(\rR\n" +
 	"totalCount\"\x19\n" +
 	"\aIDQuery\x12\x0e\n" +
-	"\x02id\x18\x01 \x01(\tR\x02idBAZ?github.com/sergisimo/ledger/internal/platform/gateway/rpc/rpcpbb\x06proto3"
+	"\x02id\x18\x01 \x01(\tR\x02idB.Z,github.com/sergisimo/anvil/gateway/rpc/rpcpbb\x06proto3"
 
 var (
 	file_query_proto_rawDescOnce sync.Once

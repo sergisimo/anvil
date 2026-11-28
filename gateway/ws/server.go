@@ -18,9 +18,9 @@ import (
 	"github.com/coder/websocket"
 	"go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
 
-	"github.com/sergisimo/ledger/internal/platform/authx"
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/logging"
+	"github.com/sergisimo/anvil/authx"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/logging"
 )
 
 // --------------------------------------------------------------- Contract

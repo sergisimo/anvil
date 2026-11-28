@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sergisimo/ledger/internal/platform/gateway/rpc"
-	"github.com/sergisimo/ledger/internal/platform/usecase/usecasetest"
+	"github.com/sergisimo/anvil/gateway/rpc"
+	"github.com/sergisimo/anvil/usecase/usecasetest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"go.uber.org/fx"

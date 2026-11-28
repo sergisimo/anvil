@@ -9,8 +9,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/resource"
-	"github.com/sergisimo/ledger/internal/platform/resource/resourcetest"
+	"github.com/sergisimo/anvil/resource"
+	"github.com/sergisimo/anvil/resource/resourcetest"
 )
 
 func TestToRestDTO(t *testing.T) {

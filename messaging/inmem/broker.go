@@ -13,8 +13,8 @@ import (
 	"errors"
 	"sync"
 
-	"github.com/sergisimo/ledger/internal/platform/logging"
-	"github.com/sergisimo/ledger/internal/platform/messaging"
+	"github.com/sergisimo/anvil/logging"
+	"github.com/sergisimo/anvil/messaging"
 )
 
 type (

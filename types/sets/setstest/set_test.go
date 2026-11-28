@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/sergisimo/ledger/internal/platform/types/sets"
-	"github.com/sergisimo/ledger/internal/platform/types/sets/setstest"
+	"github.com/sergisimo/anvil/types/sets"
+	"github.com/sergisimo/anvil/types/sets/setstest"
 )
 
 func TestEqual(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/sergisimo/ledger/internal/platform/utils/sliceutils"
+	"github.com/sergisimo/anvil/utils/sliceutils"
 )
 
 // --------------------------------------------------------------- Contract

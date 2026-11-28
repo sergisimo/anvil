@@ -10,11 +10,11 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox/outboxtest"
-	"github.com/sergisimo/ledger/internal/platform/tracing"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
+	"github.com/sergisimo/anvil/messaging/outbox"
+	"github.com/sergisimo/anvil/messaging/outbox/outboxtest"
+	"github.com/sergisimo/anvil/tracing"
 )
 
 func TestRelay(t *testing.T) {

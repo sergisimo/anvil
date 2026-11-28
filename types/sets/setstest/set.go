@@ -8,8 +8,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/sergisimo/ledger/internal/platform/types/sets"
-	"github.com/sergisimo/ledger/internal/platform/types/typestest"
+	"github.com/sergisimo/anvil/types/sets"
+	"github.com/sergisimo/anvil/types/typestest"
 )
 
 type (

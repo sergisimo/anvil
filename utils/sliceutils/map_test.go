@@ -7,7 +7,7 @@ import (
 	"github.com/google/go-cmp/cmp"
 	"github.com/stretchr/testify/assert"
 
-	"github.com/sergisimo/ledger/internal/platform/utils/sliceutils"
+	"github.com/sergisimo/anvil/utils/sliceutils"
 )
 
 func TestMap(t *testing.T) {

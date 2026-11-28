@@ -3,7 +3,7 @@ package fields_test
 import (
 	"testing"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
+	"github.com/sergisimo/anvil/fields"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

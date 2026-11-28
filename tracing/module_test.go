@@ -5,28 +5,36 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/orlangure/gnomock"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	"github.com/testcontainers/testcontainers-go"
+	"github.com/testcontainers/testcontainers-go/wait"
 	"go.opentelemetry.io/otel"
 	"go.uber.org/fx/fxtest"
 
-	"github.com/sergisimo/ledger/internal/platform/tracing"
+	"github.com/sergisimo/anvil/tracing"
 )
 
 func startJaegerContainer(t *testing.T) string {
-	container, err := gnomock.StartCustom(
-		"jaegertracing/jaeger:latest",
-		gnomock.NamedPorts{"otlp-grpc": gnomock.TCP(4317)},
-		gnomock.WithContainerName("jaeger-jsonapi-test"),
-	)
-	if err != nil {
-		t.Fatalf("failed to start jaeger container: %v", err)
-	}
+	const port = "4317/tcp"
+	container, err := testcontainers.GenericContainer(t.Context(), testcontainers.GenericContainerRequest{
+		Image:        "jaegertracing/jaeger:latest",
+		ExposedPorts: []string{port},
+		WaitingFor:   wait.ForListeningPort(port),
+		Started:      true,
+	})
+	require.NoError(t, err, "failed to start jaeger container")
 
-	t.Cleanup(func() { _ = gnomock.Stop(container) })
+	t.Cleanup(func() {
+		require.NoError(t, container.Terminate(context.Background()), "failed to stop jaeger container")
+	})
 
-	jaegerAddr := fmt.Sprintf("%s:4317", container.Host)
+	host, err := container.Host(t.Context())
+	require.NoError(t, err, "failed to get jaeger container host")
+	mappedPort, err := container.MappedPort(t.Context(), port)
+	require.NoError(t, err, "failed to get jaeger container port")
+
+	jaegerAddr := fmt.Sprintf("%s:%s", host, mappedPort)
 	return jaegerAddr
 }
 

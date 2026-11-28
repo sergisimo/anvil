@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package platform.rpc.v1;
 
-option go_package = "github.com/sergisimo/ledger/internal/platform/gateway/rpc/rpcpb";
+option go_package = "github.com/sergisimo/anvil/gateway/rpc/rpcpb";
 
 message Page {
   uint32 limit = 1;

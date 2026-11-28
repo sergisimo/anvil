@@ -4,7 +4,7 @@ package persistencetest
 import (
 	"context"
 
-	"github.com/sergisimo/ledger/internal/platform/persistence"
+	"github.com/sergisimo/anvil/persistence"
 )
 
 // Transactioner is a persistence.Transactioner without a database: Exec runs

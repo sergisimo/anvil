@@ -5,7 +5,7 @@ import (
 	"errors"
 	"time"
 
-	"github.com/sergisimo/ledger/internal/platform/authx"
+	"github.com/sergisimo/anvil/authx"
 )
 
 const AnyToken = "valid-token"

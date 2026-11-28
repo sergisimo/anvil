@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/sergisimo/ledger/internal/platform/types/tree"
+	"github.com/sergisimo/anvil/types/tree"
 	"github.com/stretchr/testify/assert"
 )
 

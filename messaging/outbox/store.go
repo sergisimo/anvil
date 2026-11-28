@@ -13,7 +13,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging"
+	"github.com/sergisimo/anvil/messaging"
 )
 
 type (

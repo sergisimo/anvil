@@ -6,7 +6,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/sergisimo/ledger/internal/platform/utils/varutils"
+	"github.com/sergisimo/anvil/utils/varutils"
 )
 
 func TestZero(t *testing.T) {

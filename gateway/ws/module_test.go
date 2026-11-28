@@ -9,11 +9,11 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxtest"
 
-	"github.com/sergisimo/ledger/internal/platform/authx"
-	"github.com/sergisimo/ledger/internal/platform/authx/authxtest"
-	"github.com/sergisimo/ledger/internal/platform/gateway/ws"
-	"github.com/sergisimo/ledger/internal/platform/gateway/ws/wstest"
-	"github.com/sergisimo/ledger/internal/platform/logging"
+	"github.com/sergisimo/anvil/authx"
+	"github.com/sergisimo/anvil/authx/authxtest"
+	"github.com/sergisimo/anvil/gateway/ws"
+	"github.com/sergisimo/anvil/gateway/ws/wstest"
+	"github.com/sergisimo/anvil/logging"
 )
 
 func TestModule(t *testing.T) {

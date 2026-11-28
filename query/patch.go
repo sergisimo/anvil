@@ -4,7 +4,7 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
+	"github.com/sergisimo/anvil/fields"
 )
 
 // --------------------------------------------------------------- Contract

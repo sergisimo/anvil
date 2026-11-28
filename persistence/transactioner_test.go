@@ -3,7 +3,7 @@ package persistence_test
 import (
 	"testing"
 
-	"github.com/sergisimo/ledger/internal/platform/persistence"
+	"github.com/sergisimo/anvil/persistence"
 	"github.com/stretchr/testify/assert"
 )
 

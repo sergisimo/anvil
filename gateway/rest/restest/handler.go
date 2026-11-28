@@ -13,7 +13,7 @@ import (
 	"testing"
 	"testing/synctest"
 
-	"github.com/sergisimo/ledger/internal/platform/gateway/rest"
+	"github.com/sergisimo/anvil/gateway/rest"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

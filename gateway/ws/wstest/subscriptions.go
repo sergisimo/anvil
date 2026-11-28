@@ -9,7 +9,7 @@ import (
 	"github.com/coder/websocket"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/gateway/ws"
+	"github.com/sergisimo/anvil/gateway/ws"
 )
 
 type (

@@ -5,7 +5,7 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/sergisimo/ledger/internal/platform/query"
+	"github.com/sergisimo/anvil/query"
 )
 
 func TestLockStrength(t *testing.T) {

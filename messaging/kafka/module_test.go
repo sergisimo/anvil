@@ -7,8 +7,8 @@ import (
 	"github.com/twmb/franz-go/pkg/kfake"
 	"go.uber.org/fx"
 
-	"github.com/sergisimo/ledger/internal/platform/messaging/kafka"
-	"github.com/sergisimo/ledger/internal/platform/messaging/messagingtest"
+	"github.com/sergisimo/anvil/messaging/kafka"
+	"github.com/sergisimo/anvil/messaging/messagingtest"
 )
 
 func TestModule(t *testing.T) {

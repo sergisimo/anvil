@@ -167,7 +167,7 @@ const file_resource_proto_rawDesc = "" +
 	"\n" +
 	"updated_at\x18\x04 \x01(\v2\x1a.google.protobuf.TimestampR\tupdatedAt\x129\n" +
 	"\n" +
-	"deleted_at\x18\x05 \x01(\v2\x1a.google.protobuf.TimestampR\tdeletedAtB;Z9github.com/sergisimo/ledger/internal/platform/resource/pbb\x06proto3"
+	"deleted_at\x18\x05 \x01(\v2\x1a.google.protobuf.TimestampR\tdeletedAtB(Z&github.com/sergisimo/anvil/resource/pbb\x06proto3"
 
 var (
 	file_resource_proto_rawDescOnce sync.Once

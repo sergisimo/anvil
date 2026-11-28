@@ -3,8 +3,8 @@ package usecase
 import (
 	"context"
 
-	"github.com/sergisimo/ledger/internal/platform/query"
-	"github.com/sergisimo/ledger/internal/platform/resource"
+	"github.com/sergisimo/anvil/query"
+	"github.com/sergisimo/anvil/resource"
 )
 
 // --------------------------------------------------------------- Contract

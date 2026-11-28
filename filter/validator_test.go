@@ -7,8 +7,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/filter"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/filter"
 )
 
 type testType string

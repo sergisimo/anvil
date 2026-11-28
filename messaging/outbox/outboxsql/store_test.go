@@ -3,23 +3,23 @@ package outboxsql_test
 import (
 	"context"
 	"fmt"
+	"runtime"
 	"testing"
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/orlangure/gnomock"
-	mysqlpreset "github.com/orlangure/gnomock/preset/mysql"
-	pgpreset "github.com/orlangure/gnomock/preset/postgres"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
+	tcmysql "github.com/testcontainers/testcontainers-go/modules/mysql"
+	tcpostgres "github.com/testcontainers/testcontainers-go/modules/postgres"
 	"gorm.io/driver/mysql"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 
-	"github.com/sergisimo/ledger/internal/platform/fields"
-	"github.com/sergisimo/ledger/internal/platform/messaging"
-	"github.com/sergisimo/ledger/internal/platform/messaging/outbox/outboxsql"
-	persistencesqldb "github.com/sergisimo/ledger/internal/platform/persistence/sqldb"
+	"github.com/sergisimo/anvil/fields"
+	"github.com/sergisimo/anvil/messaging"
+	"github.com/sergisimo/anvil/messaging/outbox/outboxsql"
+	persistencesqldb "github.com/sergisimo/anvil/persistence/sqldb"
 )
 
 type backend struct {
@@ -37,23 +37,22 @@ func backends() []backend {
 func startPostgres(t *testing.T) gorm.Dialector {
 	t.Helper()
 
-	container, err := gnomock.Start(
-		pgpreset.Preset(
-			pgpreset.WithUser("acme", "acme"),
-			pgpreset.WithDatabase("acme"),
-			pgpreset.WithVersion("18.6"),
-		),
+	container, err := tcpostgres.Run(
+		t.Context(),
+		"postgres:18.6",
+		tcpostgres.WithDatabase("acme"),
+		tcpostgres.WithUsername("acme"),
+		tcpostgres.WithPassword("acme"),
+		tcpostgres.BasicWaitStrategies(),
 	)
 	require.NoError(t, err, "failed to start postgres container")
 
 	t.Cleanup(func() {
-		require.NoError(t, gnomock.Stop(container), "failed to stop postgres container")
+		require.NoError(t, container.Terminate(context.Background()), "failed to stop postgres container")
 	})
 
-	dsn := fmt.Sprintf(
-		"host=%s port=%d user=acme password=acme dbname=acme sslmode=disable",
-		container.Host, container.DefaultPort(),
-	)
+	dsn, err := container.ConnectionString(t.Context(), "sslmode=disable")
+	require.NoError(t, err, "failed to get postgres connection string")
 
 	return postgres.Open(dsn)
 }
@@ -61,22 +60,27 @@ func startPostgres(t *testing.T) gorm.Dialector {
 func startMySQL(t *testing.T) gorm.Dialector {
 	t.Helper()
 
-	container, err := gnomock.Start(
-		mysqlpreset.Preset(
-			mysqlpreset.WithUser("acme", "acme"),
-			mysqlpreset.WithDatabase("acme"),
-		),
+	image := "mysql:8.0.22"
+	if runtime.GOARCH == "arm64" {
+		image = "mysql/mysql-server:8.0.22"
+	}
+
+	container, err := tcmysql.Run(
+		t.Context(),
+		image,
+		tcmysql.WithDatabase("acme"),
+		tcmysql.WithUsername("acme"),
+		tcmysql.WithPassword("acme"),
 	)
+
 	require.NoError(t, err, "failed to start mysql container")
 
 	t.Cleanup(func() {
-		require.NoError(t, gnomock.Stop(container), "failed to stop mysql container")
+		require.NoError(t, container.Terminate(context.Background()), "failed to stop mysql container")
 	})
 
-	dsn := fmt.Sprintf(
-		"acme:acme@tcp(%s:%d)/acme?charset=utf8mb4&parseTime=True",
-		container.Host, container.DefaultPort(),
-	)
+	dsn, err := container.ConnectionString(t.Context(), "charset=utf8mb4", "parseTime=True")
+	require.NoError(t, err, "failed to get mysql connection string")
 
 	return mysql.Open(dsn)
 }

@@ -8,7 +8,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/sergisimo/ledger/internal/platform/types"
+	"github.com/sergisimo/anvil/types"
 )
 
 func TestUppercasedMarshalUnmarshal(t *testing.T) {
